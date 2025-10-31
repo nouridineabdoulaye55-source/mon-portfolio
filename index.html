@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>mon site</title>
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+  <body class="p-3 bg-blue-50">
+    <nav class="shadow-md p-6 justify-between flex">
+      <div class="flex gap-3 px-3 py-4">
+        <img src="src/image/l6.png" class="w-14" alt="" />
+        <a href="" class="text-blue-800 text-4xl font-bold">AB-SITE</a>
+      </div>
+      <div>
+        <ul class="flex gap-4 my-5 font-bold">
+          <div class="hidden lg:flex gap-4">
+            <li>
+              <a href="#pit" class="hover:text-amber-300 sm:hidden">Aceil</a>
+            </li>
+            <li><a href="#li" class="hover:text-amber-300">apropos</a></li>
+            <li>
+              <a href="#p" class="hover:text-amber-300">nos apprenants</a>
+            </li>
+            <li>
+              <a href="#iu" class="hover:text-amber-300">nos programme</a>
+            </li>
+            <li>
+              <a href="#lo" class="hover:text-amber-300">contactez-nous</a>
+            </li>
+          </div>
+          <li><a href="#io" class="hover:text-amber-300">inscrivez-vous</a></li>
+        </ul>
+      </div>
+    </nav>
+    <section
+      class="mx-auto flex my-7 gap-7 bg-blue-200 px-4 py-2 sm:flex-row flex-col"
+      id="pit"
+    >
+      <div class="my-4">
+        <h1 class="text-6xl font-bold">
+          TRANSFORMEZ VOTRE <br />
+          CARRIERE AVEC <br />
+          <span class="text-orange-400">AB-SITE</span>
+        </h1>
+        <p>
+          un programme intensif de 3 mois en developpement de logiciels modernes
+        </p>
+        <p>
+          <button class="bg-orange-400">incrivez-vous des mainténant</button>
+        </p>
+      </div>
+      <div>
+        <img src="src/image/L1 - Copie.jpg" class="w-110 rounded-4xl" alt="" />
+      </div>
+    </section>
+    <section class="gap-7 items-center text-center" id="iu">
+      <div class="sm: block">
+        <h1 class="font-bold text-3xl sm:items-center">
+          notre programme d'etude
+        </h1>
+        <p class="">
+          notre programme est structuré en plusieurs modules couvrant different
+          stack technologique
+        </p>
+      </div>
+      <div
+        class="flex gap-7 justify-between my-7 sm:flex-row flex-col text-center p-2 sm:p-4"
+      >
+        <div class="bg-amber-600 sm:mx-20">
+          <img src="src/image/ll1.png" class="w-10" alt="" />
+          <p class="items-center">developpement web</p>
+        </div>
+        <div class="bg-amber-600">
+          <img src="src/image/ll2.png" class="w-10" alt="" />
+          <p>developpement mobile</p>
+        </div>
+        <div class="bg-amber-600">
+          <img src="src/image/ll4.png" class="w-10" alt="" />
+          <p>intelligence artificielle</p>
+        </div>
+        <div class="bg-amber-600">
+          <img src="src/image/modem.png" class="w-10" alt="" />
+          <p>cloud computing</p>
+        </div>
+      </div>
+    </section>
+    <section class="flex gap-7 sm:flex-row flex-col" id="li">
+      <div>
+        <img
+          src="src/image/l5 (1) - Copie.jpg"
+          class="w-110 rounded-4xl"
+          alt=""
+        />
+      </div>
+      <p class="my-20">
+        <span class="font-bold text-5xl">pourquoi choisir AB-SITE?</span> <br />
+        <span class="text-orange-400 font-bold text-3xl:">AB-SITE</span> est un
+        programme composé de session intensives de 3 mois,<br />
+        didié à l'enpprentissage des technologique modernes de logiciels .<br />
+        Que vous soyez interéssé par le developpement web,mobile,l'intelligence
+        artificielle ou le cloud,<br />notre programme est conçu pour vous
+        preparer aux defis du du monde technologique
+      </p>
+    </section>
+    <section id="lo">
+      <form
+        class="max-w-xl mx-auto p-6 rounded-lg shadow-md space-y-6 bg-fuchsia-200"
+      >
+        <h2 class="text-2xl font-bold text-gray-800">Contactez-nous</h2>
+
+        <div>
+          <label for="name" class="block text-sm font-medium text-gray-700"
+            >Nom</label
+          >
+          <input
+            type="text"
+            id="name"
+            name="name"
+            required
+            class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"
+          />
+        </div>
+
+        <div>
+          <label for="email" class="block text-sm font-medium text-gray-700"
+            >Email</label
+          >
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"
+          />
+        </div>
+
+        <div>
+          <label for="message" class="block text-sm font-medium text-gray-700"
+            >Message</label
+          >
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            required
+            class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"
+          ></textarea>
+        </div>
+
+        <button
+          type="submit"
+          class="w-full bg-indigo-600 text-white font-semibold py-2 px-4 rounded-md hover:bg-indigo-700 transition"
+        >
+          Envoyer
+        </button>
+      </form>
+    </section>
+    <section class="mx-auto my-7">
+      <h1 class="text-center text-3xl font-bold">nos programmes</h1>
+      <p class="text-center">
+        N'hésitez pas à explorer mes projets et à me contacter pour discuter de
+        vos besoins <br />
+        en développement web
+      </p>
+      <p class="text-center">
+        Mes compétences incluent HTML5, CSS3, JavaScript, React et Vue.js pour
+        créer des expériences <br />
+        web exceptionnelles
+      </p>
+      <div class="flex grid-cols-2 flex-wrap justify-between gap-7 my-7">
+        <div class="shadow-md rounded-2xl">
+          <img
+            src="src/image/y1.webp"
+            class="w-90 h-80 rounded-lg shadow-md border border-gray-200"
+            alt=" "
+          />
+          <h3 class="font-bold">Innovations CSS</h3>
+          <p>Les container queries révolutionnent le design...</p>
+        </div>
+        <div class="shadow-md rounded-2xl">
+          <img
+            src="src/image/y2.jpg"
+            class="w-90 h-80 rounded-lg shadow-md border border-gray-200"
+            alt=""
+          />
+          <h3 class="font-bold">inition à la programmation</h3>
+          <p>
+            Vous allez vous initier à la programmation <br />
+            avec des langages accessibles, faciles à apprendre, <br />
+            et incontournables du Web : HTML5 et CSS3.
+          </p>
+        </div>
+
+        <div class="shadow-md rounded-2xl">
+          <img
+            src="src/image/y4.webp"
+            class="w-90 h-80 rounded-lg shadow-md border border-gray-200"
+            alt=""
+          />
+          <h3 class="font-bold">Intelligence Artificielle</h3>
+          <p>L'IA s'intègre de plus en plus dans les applications...</p>
+        </div>
+        <div class="shadow-md rounded-2xl">
+          <img
+            src="src/image/y5.jpg"
+            class="w-90 h-80 rounded-lg shadow-md border border-gray-200"
+            alt=""
+          />
+          <h3 class="font-bold">Frameworks JavaScript</h3>
+          <p>React et Vue continuent de dominer l'écosystème...</p>
+        </div>
+        <div class="shadow-md rounded-2xl">
+          <img
+            src="src/image/R.jpeg"
+            class="w-90 h-80 rounded-lg shadow-md border border-gray-200"
+            alt=""
+          />
+          <h3 class="font-bold">Architecture Serverless</h3>
+          <p>Les fonctions cloud deviennent incontournables...</p>
+        </div>
+        <div class="shadow-md rounded-2xl">
+          <img
+            src="src/image/r1.webp"
+            class="w-90 h-80 rounded-lg shadow-md border border-gray-200"
+            alt=""
+          />
+          <h3 class="font-bold">le courage</h3>
+          <p>
+            plus tu code plus tu matrise, <br />
+            comprendre une langage avant de te lancer <br />
+            dans une autre langage
+          </p>
+        </div>
+      </div>
+    </section>
+    <section>
+      <footer class="bg-gray-800 text-white py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row justify-between items-center">
+            <p class="text-sm">&copy; construire ton avenir</p>
+            <div class="flex space-x-4 mt-4 md:mt-0">
+              <a href="#pit" class="text-sm hover:text-gray-400"
+                >Terms of Service</a
+              >
+              <a href="#lo" class="text-sm hover:text-gray-400">Contact</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </section>
+  </body>
+</html>
